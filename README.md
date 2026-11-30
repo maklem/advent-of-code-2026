@@ -29,7 +29,10 @@ See [Advent of Code](https://adventofcode.com/) for puzzles, instructions and in
 🔲🔲 [Day 11](11/)  
 🔲🔲 [Day 12](12/)  
 
-🔲: open...
-⭐: Solved myself
+🔲: open..  .
+⭐: Solved myself  
 💫: I needed some inspiration online
+
+Previous years:
+* [2025](github.com/maklem/advent-of-code-2025)
 
