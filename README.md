@@ -16,7 +16,7 @@ See [Advent of Code](https://adventofcode.com/) for puzzles, instructions and in
 
 # Puzzles
 
-🔲🔲 [Day 01](01/)  
+⭐⭐ [Day 01](01/)  
 🔲🔲 [Day 02](02/)  
 🔲🔲 [Day 03](03/)  
 🔲🔲 [Day 04](04/)  
