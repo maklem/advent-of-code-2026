@@ -18,7 +18,7 @@ See [Advent of Code](https://adventofcode.com/) for puzzles, instructions and in
 
 ⭐⭐ [Day 01 - Identifying Identifiers](01/)  
 ⭐⭐ [Day 02 - Choo choo!](02/)  
-🔲🔲 [Day 03](03/)  
+⭐⭐ [Day 03 - Be Square!](03/)  
 🔲🔲 [Day 04](04/)  
 🔲🔲 [Day 05](05/)  
 🔲🔲 [Day 06](06/)  
