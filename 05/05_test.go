@@ -31,4 +31,5 @@ func TestOperate(t *testing.T) {
 	_test_operate(t, 1234, Button{Replace, 2, 4}, 1434)
 	_test_operate(t, 20, Button{Replace, 0, 4}, 24)
 	_test_operate(t, 20, Button{Replace, 2, 4}, 40)
+	_test_operate(t, 0, Button{Replace, 0, 5}, 5)
 }
