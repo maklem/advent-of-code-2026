@@ -137,9 +137,7 @@ func main() {
 		buttons = append(buttons, read_button(line))
 	}
 	fmt.Println("Buttons: ", len(buttons))
-	for _, btn1 := range buttons {
-		fmt.Println(btn1)
-	}
+
 	results := make(map[int]int)
 
 	for _, btn1 := range buttons {
@@ -160,4 +158,34 @@ func main() {
 		sum += key
 	}
 	fmt.Println("A Sum: ", sum)
+
+	stack := make([]int, 1)
+	results_b := make(map[int]int)
+	results_b[0] = 1
+
+	for len(stack) > 0 {
+		// pop stack
+		current := stack[len(stack)-1]
+		stack = stack[:len(stack)-1]
+
+		for _, btn := range buttons {
+			new := operate(current, btn)
+			if new >= 10000 {
+				continue
+			}
+
+			_, exists := results_b[new]
+			if !exists {
+				stack = append(stack, new)
+				results_b[new] = 1
+			}
+		}
+	}
+
+	sum = 0
+	for key := range results_b {
+		sum += key
+	}
+	fmt.Println("B Sum: ", sum)
+
 }
